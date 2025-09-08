@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\djidj\\source\\repos\\StarWarsPlanetStats\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0966AAC6-2BF1-40FC-BEFB-315F35751C1D}|StarWarsPlanetStats\\StarWarsPlanetStats.csproj|c:\\users\\djidj\\source\\repos\\starwarsplanetstats\\starwarsplanetstats\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0966AAC6-2BF1-40FC-BEFB-315F35751C1D}|StarWarsPlanetStats\\StarWarsPlanetStats.csproj|solutionrelative:starwarsplanetstats\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0966AAC6-2BF1-40FC-BEFB-315F35751C1D}|StarWarsPlanetStats\\StarWarsPlanetStats.csproj|c:\\users\\djidj\\source\\repos\\starwarsplanetstats\\starwarsplanetstats\\dtos\\root.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0966AAC6-2BF1-40FC-BEFB-315F35751C1D}|StarWarsPlanetStats\\StarWarsPlanetStats.csproj|solutionrelative:starwarsplanetstats\\dtos\\root.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0966AAC6-2BF1-40FC-BEFB-315F35751C1D}|StarWarsPlanetStats\\StarWarsPlanetStats.csproj|c:\\users\\djidj\\source\\repos\\starwarsplanetstats\\starwarsplanetstats\\dtos\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0966AAC6-2BF1-40FC-BEFB-315F35751C1D}|StarWarsPlanetStats\\StarWarsPlanetStats.csproj|solutionrelative:starwarsplanetstats\\dtos\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0966AAC6-2BF1-40FC-BEFB-315F35751C1D}|StarWarsPlanetStats\\StarWarsPlanetStats.csproj|c:\\users\\djidj\\source\\repos\\starwarsplanetstats\\starwarsplanetstats\\newfolder\\apidatareader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0966AAC6-2BF1-40FC-BEFB-315F35751C1D}|StarWarsPlanetStats\\StarWarsPlanetStats.csproj|solutionrelative:starwarsplanetstats\\newfolder\\apidatareader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0966AAC6-2BF1-40FC-BEFB-315F35751C1D}|StarWarsPlanetStats\\StarWarsPlanetStats.csproj|c:\\users\\djidj\\source\\repos\\starwarsplanetstats\\starwarsplanetstats\\newfolder\\iapidatareader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0966AAC6-2BF1-40FC-BEFB-315F35751C1D}|StarWarsPlanetStats\\StarWarsPlanetStats.csproj|solutionrelative:starwarsplanetstats\\newfolder\\iapidatareader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0966AAC6-2BF1-40FC-BEFB-315F35751C1D}|StarWarsPlanetStats\\StarWarsPlanetStats.csproj|c:\\users\\djidj\\source\\repos\\starwarsplanetstats\\starwarsplanetstats\\newfolder\\mockstarwarsapidatareader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0966AAC6-2BF1-40FC-BEFB-315F35751C1D}|StarWarsPlanetStats\\StarWarsPlanetStats.csproj|solutionrelative:starwarsplanetstats\\newfolder\\mockstarwarsapidatareader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Root.cs",
+              "DocumentMoniker": "C:\\Users\\djidj\\source\\repos\\StarWarsPlanetStats\\StarWarsPlanetStats\\DTOs\\Root.cs",
+              "RelativeDocumentMoniker": "StarWarsPlanetStats\\DTOs\\Root.cs",
+              "ToolTip": "C:\\Users\\djidj\\source\\repos\\StarWarsPlanetStats\\StarWarsPlanetStats\\DTOs\\Root.cs",
+              "RelativeToolTip": "StarWarsPlanetStats\\DTOs\\Root.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T23:06:13.222Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Result.cs",
+              "DocumentMoniker": "C:\\Users\\djidj\\source\\repos\\StarWarsPlanetStats\\StarWarsPlanetStats\\DTOs\\Result.cs",
+              "RelativeDocumentMoniker": "StarWarsPlanetStats\\DTOs\\Result.cs",
+              "ToolTip": "C:\\Users\\djidj\\source\\repos\\StarWarsPlanetStats\\StarWarsPlanetStats\\DTOs\\Result.cs",
+              "RelativeToolTip": "StarWarsPlanetStats\\DTOs\\Result.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T21:46:30.346Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MockStarWarsApiDataReader.cs",
+              "DocumentMoniker": "C:\\Users\\djidj\\source\\repos\\StarWarsPlanetStats\\StarWarsPlanetStats\\NewFolder\\MockStarWarsApiDataReader.cs",
+              "RelativeDocumentMoniker": "StarWarsPlanetStats\\NewFolder\\MockStarWarsApiDataReader.cs",
+              "ToolTip": "C:\\Users\\djidj\\source\\repos\\StarWarsPlanetStats\\StarWarsPlanetStats\\NewFolder\\MockStarWarsApiDataReader.cs",
+              "RelativeToolTip": "StarWarsPlanetStats\\NewFolder\\MockStarWarsApiDataReader.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T20:32:43.722Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IApiDataReader.cs",
+              "DocumentMoniker": "C:\\Users\\djidj\\source\\repos\\StarWarsPlanetStats\\StarWarsPlanetStats\\NewFolder\\IApiDataReader.cs",
+              "RelativeDocumentMoniker": "StarWarsPlanetStats\\NewFolder\\IApiDataReader.cs",
+              "ToolTip": "C:\\Users\\djidj\\source\\repos\\StarWarsPlanetStats\\StarWarsPlanetStats\\NewFolder\\IApiDataReader.cs",
+              "RelativeToolTip": "StarWarsPlanetStats\\NewFolder\\IApiDataReader.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T19:26:46.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ApiDataReader.cs",
+              "DocumentMoniker": "C:\\Users\\djidj\\source\\repos\\StarWarsPlanetStats\\StarWarsPlanetStats\\NewFolder\\ApiDataReader.cs",
+              "RelativeDocumentMoniker": "StarWarsPlanetStats\\NewFolder\\ApiDataReader.cs",
+              "ToolTip": "C:\\Users\\djidj\\source\\repos\\StarWarsPlanetStats\\StarWarsPlanetStats\\NewFolder\\ApiDataReader.cs",
+              "RelativeToolTip": "StarWarsPlanetStats\\NewFolder\\ApiDataReader.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T19:26:09.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\djidj\\source\\repos\\StarWarsPlanetStats\\StarWarsPlanetStats\\Program.cs",
+              "RelativeDocumentMoniker": "StarWarsPlanetStats\\Program.cs",
+              "ToolTip": "C:\\Users\\djidj\\source\\repos\\StarWarsPlanetStats\\StarWarsPlanetStats\\Program.cs",
+              "RelativeToolTip": "StarWarsPlanetStats\\Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAmwBMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T18:22:53.932Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

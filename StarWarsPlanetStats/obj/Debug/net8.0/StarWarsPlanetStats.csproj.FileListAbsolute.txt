@@ -1,0 +1,14 @@
+C:\Users\djidj\source\repos\StarWarsPlanetStats\StarWarsPlanetStats\bin\Debug\net8.0\StarWarsPlanetStats.exe
+C:\Users\djidj\source\repos\StarWarsPlanetStats\StarWarsPlanetStats\bin\Debug\net8.0\StarWarsPlanetStats.deps.json
+C:\Users\djidj\source\repos\StarWarsPlanetStats\StarWarsPlanetStats\bin\Debug\net8.0\StarWarsPlanetStats.runtimeconfig.json
+C:\Users\djidj\source\repos\StarWarsPlanetStats\StarWarsPlanetStats\bin\Debug\net8.0\StarWarsPlanetStats.dll
+C:\Users\djidj\source\repos\StarWarsPlanetStats\StarWarsPlanetStats\bin\Debug\net8.0\StarWarsPlanetStats.pdb
+C:\Users\djidj\source\repos\StarWarsPlanetStats\StarWarsPlanetStats\obj\Debug\net8.0\StarWarsPlanetStats.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\djidj\source\repos\StarWarsPlanetStats\StarWarsPlanetStats\obj\Debug\net8.0\StarWarsPlanetStats.AssemblyInfoInputs.cache
+C:\Users\djidj\source\repos\StarWarsPlanetStats\StarWarsPlanetStats\obj\Debug\net8.0\StarWarsPlanetStats.AssemblyInfo.cs
+C:\Users\djidj\source\repos\StarWarsPlanetStats\StarWarsPlanetStats\obj\Debug\net8.0\StarWarsPlanetStats.csproj.CoreCompileInputs.cache
+C:\Users\djidj\source\repos\StarWarsPlanetStats\StarWarsPlanetStats\obj\Debug\net8.0\StarWarsPlanetStats.dll
+C:\Users\djidj\source\repos\StarWarsPlanetStats\StarWarsPlanetStats\obj\Debug\net8.0\refint\StarWarsPlanetStats.dll
+C:\Users\djidj\source\repos\StarWarsPlanetStats\StarWarsPlanetStats\obj\Debug\net8.0\StarWarsPlanetStats.pdb
+C:\Users\djidj\source\repos\StarWarsPlanetStats\StarWarsPlanetStats\obj\Debug\net8.0\StarWarsPlanetStats.genruntimeconfig.cache
+C:\Users\djidj\source\repos\StarWarsPlanetStats\StarWarsPlanetStats\obj\Debug\net8.0\ref\StarWarsPlanetStats.dll
