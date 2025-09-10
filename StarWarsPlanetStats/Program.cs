@@ -1,4 +1,5 @@
-﻿using System.Text.Json;
+﻿using System.Numerics;
+using System.Text.Json;
 
 using StarWarsPlanetsStats.NewFolder;
 using StarWarsPlanetStats.DTOs;
@@ -59,62 +60,70 @@ public class StarWarsPlanetsStatsApp
         {
             Console.WriteLine(planet);
         }
+
+        var propertyNamesToSelectorsMapping=
+            new Dictionary<string, Func<Planet, int?>>
+            {
+                ["population"]=planet=>planet.Population,
+                ["diameter"] = planet => planet.Diameter,
+                ["surface water"] = planet => planet.SurfaceWater
+
+            };
         Console.WriteLine();
         Console.WriteLine("The statistic of which property would you " +
             "like to see?");
-        Console.WriteLine("population");
-        Console.WriteLine("diameter");
-        Console.WriteLine("surface water");
+        Console.WriteLine(string.Join(Environment.NewLine,propertyNamesToSelectorsMapping.Keys));
 
         var userChoice=Console.ReadLine();
-
-        if (userChoice == "population")
+        if (userChoice is null || !propertyNamesToSelectorsMapping.ContainsKey(userChoice))
         {
-            ShowStatisc(planets,
-                "population",
-                planet => planet.Population); }
+              
             
-        else if (userChoice == "diameter")
-        {
-            ShowStatisc(planets,
-                "diameter",
-                planet => planet.Diameter);
+                Console.WriteLine("Invalid choice.");
+            
         }
 
-       
-        else if (userChoice == "surface water")
-        {
-            ShowStatisc(planets,
-               "surface water",
-               planet => planet.SurfaceWater);        
-       
-        }
         else
         {
-            Console.WriteLine("Invalid choice.");
+            ShowStatisc(planets,
+                userChoice,
+                propertyNamesToSelectorsMapping[userChoice]);
         }
         
 
     }
-    private void ShowStatisc(
+
+    private static void ShowStatisc(
         IEnumerable<Planet>planets,
         string propertyName,
         Func<Planet, int?> propertySelector)
     {
-        var planetWithMaxPropertyValue =
-            planets.MaxBy(propertySelector);
-        Console.WriteLine($"Max{propertyName} is: " +
-            $"{propertySelector(planetWithMaxPropertyValue)}" +
-            $"(planet: {planetWithMaxPropertyValue.Name})");
+        ShowStatisc(
+            "Max",
+            planets.MaxBy(propertySelector),
+            propertySelector, propertyName);
 
-        var planetWithMinPropertyValue =
-           planets.MinBy(propertySelector);
-        Console.WriteLine($"Min{propertyName} is: " +
-            $"{propertySelector(planetWithMinPropertyValue)}" +
-            $"(planet: {planetWithMinPropertyValue.Name})");
+        ShowStatisc(
+            "Min",
+            planets.MinBy(propertySelector),
+            propertySelector, propertyName);
+
+    
     }
 
-    private IEnumerable<Planet>ToPlanets(Root? root)
+    private static void ShowStatisc(string descriptor, 
+        Planet selectedPlanet,
+        Func<Planet, int?> propertySelector, 
+        string propertyName)
+    {
+       
+        Console.WriteLine($"{descriptor}{propertyName} is: " +
+            $"{propertySelector(selectedPlanet)}" +
+            $"(planet: {selectedPlanet.Name})");
+
+    }
+
+    private static IEnumerable<Planet> ToPlanets(Root? root)
     {
         if(root == null)
         {

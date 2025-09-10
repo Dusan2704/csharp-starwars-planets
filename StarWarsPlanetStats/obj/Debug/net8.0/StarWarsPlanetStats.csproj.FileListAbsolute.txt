@@ -12,3 +12,4 @@ C:\Users\djidj\source\repos\StarWarsPlanetStats\StarWarsPlanetStats\obj\Debug\ne
 C:\Users\djidj\source\repos\StarWarsPlanetStats\StarWarsPlanetStats\obj\Debug\net8.0\StarWarsPlanetStats.pdb
 C:\Users\djidj\source\repos\StarWarsPlanetStats\StarWarsPlanetStats\obj\Debug\net8.0\StarWarsPlanetStats.genruntimeconfig.cache
 C:\Users\djidj\source\repos\StarWarsPlanetStats\StarWarsPlanetStats\obj\Debug\net8.0\ref\StarWarsPlanetStats.dll
+C:\Users\djidj\source\repos\StarWarsPlanetStats\StarWarsPlanetStats\obj\Debug\net8.0\StarWarsPlanetStats.sourcelink.json

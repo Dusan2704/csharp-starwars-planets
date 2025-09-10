@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("StarWarsPlanetStats")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+263e0b32864afe2b3f2996f7ba1272670ebdf690")]
 [assembly: System.Reflection.AssemblyProductAttribute("StarWarsPlanetStats")]
 [assembly: System.Reflection.AssemblyTitleAttribute("StarWarsPlanetStats")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
